@@ -1,23 +1,26 @@
-My protofoli
+<h1>My protofoli</h1>
 
-Profile card
--name
--gender
--birthdate
--place of birth
+<h2>Profile card</h2>
+<ul>
+<li>name</li>
+<li>gender</li>
+<li>birthdate</li>
+<li>place of birth</li>
+</ul>
 
+<h3>Hobby</h3>
+<ul>
+<li>what i do in my holiday</li>
+<li>how i have started doing </li>
+</ul>
 
-Hobby
--what i do in my holiday
--how i have started doing 
+<h4>Education</h4>
+<ul>
+<li>my education journey</li>
+<li>why i become to study in japan</li>
+</ul>
 
-
-Education
--my education journey
--why i become to study in japan
-
-
-my social media
+<h5>my social media</h5>
 linnh2368@gmail.com
 fb-Htet Naing Linn
 insta- rin_thelight
