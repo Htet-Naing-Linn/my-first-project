@@ -1,4 +1,4 @@
-<h1>My protofoli</h1>
+<h1>My portfolio</h1>
 
 <h2>Profile card</h2>
 <ul>
